@@ -1,30 +1,32 @@
 # Inline Attachments
 
-Inline Attachments shows pasted screenshots and long text where you paste them in BB messages.
+Inline Attachments puts a clickable file link where you paste a screenshot or long text in BB. The link stays in the same spot after you send the message.
+
+![A BB draft with layout.png and Pasted text.txt linked inside a sentence](screenshots/composer.jpg)
 
 ## Install
 
-Install **Inline Attachments** from BB Community, or install the first release directly.
+Install version 0.1.0 from GitHub. It requires BB 0.51.0 or later and Plugin SDK 0.6.216 or later.
 
 ```sh
 bb plugin install 'git:https://github.com/ostiums/bb-plugin-inline-attachments.git@v0.1.0'
 ```
 
-In the BB CLI, select it as your message editor.
+Select Inline Attachments as your message editor.
 
 ```sh
 bb settings ui set composer.provider inline-attachments/composer
 ```
 
-Use BB 0.51.0 or later with Plugin SDK 0.6.216 or later.
+## Edit a long paste
 
-## Paste an attachment
+BB attaches long pastes as `Pasted text.txt`. Press Undo once to bring the full text back into the editor.
 
-Put the cursor where you want the attachment reference and paste a screenshot or a long block of plain text. BB keeps the reference at that position in the draft and in the sent message. Undo a long text paste once to put the full text in the draft for editing.
+![The original render log back in the BB editor after Undo](screenshots/undo-long-paste.jpg)
 
 ## Build from source
 
-Run these commands from the plugin directory with npm and the BB CLI available.
+Run these commands from the plugin directory.
 
 ```sh
 npm ci
