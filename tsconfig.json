@@ -16,17 +16,16 @@
       "node"
     ],
     "paths": {
-      "@/components/ui/icon": [
-        "../bb/packages/plugin-registry/flavors/components/ui/icon.tsx"
-      ],
       "@/*": [
-        "../bb/packages/shared-ui/src/*"
+        "./*"
       ]
     }
   },
   "include": [
     "server.ts",
     "app.tsx",
-    "src"
+    "src",
+    "components",
+    "lib"
   ]
 }
